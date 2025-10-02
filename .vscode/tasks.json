@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run YouTube Downloader",
+			"type": "shell",
+			"command": "D:/repo/myCode/youtube_downloader/.venv/Scripts/python.exe",
+			"args": [
+				"main.py"
+			],
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
